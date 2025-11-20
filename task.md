@@ -1,0 +1,5 @@
+- Weather conditions
+- Gear that increases stats very briefly
+- Experience
+- Twitch/Streaming integration
+- special abilities (IE clutch (no endurance loss at last 10% of race or 100 length etc))

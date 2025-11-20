@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebSocket Track Race</title>
+  <style>
+    body { margin:0; overflow:hidden; background:#222; color:#fff; }
+    #race-info {
+      background: rgba(34,34,34,0.92);
+      color: #fff;
+      padding: 18px 40px 14px 40px;
+      border-radius: 12px;
+      font-family: sans-serif;
+      box-shadow: 0 2px 12px #0008;
+      text-align: center;
+      min-width: 260px;
+      pointer-events: none;
+    }
+    canvas { display:block; }
+  </style>
+</head>
+<body>
+  <div id="race-info"></div>
+  <canvas id="canvas"></canvas>
+  <script src="./raceClient.js"></script>
+</body>
+</html>

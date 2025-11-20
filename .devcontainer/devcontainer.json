@@ -1,0 +1,19 @@
+{
+  "name": "GameSim WebSocket (.NET 10)",
+  "dockerComposeFile": "docker-compose.yml",
+  "workspaceFolder": "/workspace",
+  "service": "devcontainer",
+  "customizations": {
+    "vscode": {
+        "extensions": [
+            "ms-dotnettools.csharp",
+            "ms-vscode.js-debug-nightly",
+            "ms-dotnettools.csdevkit",
+            "ue.alphabetical-sorter"
+        ]
+    }
+  },
+  "forwardPorts": [5000],
+  "postCreateCommand": "dotnet dev-certs https && dotnet restore",
+  "remoteUser": "root"
+}
